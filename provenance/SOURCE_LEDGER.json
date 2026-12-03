@@ -1,0 +1,32 @@
+{
+  "source_baseline": "ECD Post-F7 v0.1, 2026-10-30",
+  "original_archives": [
+    {
+      "role": "ECD Skill draft",
+      "sha256": "288a306a0101d3127be835677072c0feea6323cca65a7f9dced1bee1697ad439",
+      "treatment": "Internal identity, integrity and general method review"
+    },
+    {
+      "role": "Portable Research Handoff Packet",
+      "sha256": "3e2f287b7c9a5f1f361f740036b17ca19c3dee5f09301c49d19387d31c9a4d38",
+      "treatment": "Internal source, method and F7 status review"
+    }
+  ],
+  "f7_binding_in_both_manifests": "dc05f3bc73a036b29b6dc238b0fa1916615fe80512067ee91f7d679a3f274471",
+  "se12_public_predecessors": [
+    {
+      "url": "https://github.com/chenxuanwu107-cell/xcsoa-se12-r01-r02",
+      "release": "v0.1.0-rc.2",
+      "commit": "58f4152363e3e80718bf7ec372a78ac734e90157",
+      "tree": "1d8fa40bb6cd9b13fa8e911e9e685d2328a94103",
+      "license_sha256": "324458201617d43e9ece6f723994c663e4ce15652ea43f77c9ca04bfa5f39d82"
+    },
+    {
+      "url": "https://github.com/chenxuanwu107-cell/xcsoa-se12-r03",
+      "release": "v0.1.0-rc.1",
+      "commit": "e9cbf162063b01564b7de787993fe8d35f567464",
+      "tree": "aa9c398d4257236a66d8e358897c11ffab9411e1",
+      "license_sha256": "52d57e3c3bdf84086cdb1891819e5d10585e8d83c63a7ac6c6b6fb4be3e32a04"
+    }
+  ]
+}

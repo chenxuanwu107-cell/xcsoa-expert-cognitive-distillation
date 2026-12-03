@@ -1,0 +1,319 @@
+{
+  "release": "v0.1.0-rc.1",
+  "license_version": "0.1.0",
+  "rights_holder_attestation": "PENDING_FOR_EXACT_ECD_PAYLOAD",
+  "designation_rule": "For the designated ECD release upon express adoption and authorized publication, DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED identifies proposed covered material only to the extent the licensor actually controls protectable expression.",
+  "human_authorship_and_title": "Historical authority is scoped to predecessor releases. ECD grant applies only to actual controlled rights; protectability or exclusive ownership of AI output is not presumed.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "content_basis": "new_packaging",
+      "source": "Common local cache exclusions typed for this candidate",
+      "authority_status": "COMMON_CONFIGURATION",
+      "ecd_license_designation": "COMMON_CONFIGURATION_OUTSIDE_GRANT",
+      "treatment": "No claim over generic configuration patterns.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "content_basis": "new_editorial",
+      "source": "ECD release-specific summary and F7 disposition",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "content_basis": "new_editorial",
+      "source": "New prose reflecting SE12 contribution process and license section 5",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "FILE_LIST.md",
+      "content_basis": "generated_facts",
+      "source": "ECD allowlist and repository inventory",
+      "authority_status": "FACTUAL_ACCOUNTING_ONLY",
+      "ecd_license_designation": "FACTUAL_METADATA_OUTSIDE_GRANT",
+      "treatment": "No claim over facts, identifiers, hashes or status values.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "LICENSE",
+      "content_basis": "inherited_license",
+      "source": "R03 adopted English LICENSE with ECD scope substitutions",
+      "authority_status": "PREDECESSOR_SCOPE_ADAPTATION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "LICENSE_INSTRUMENT_OR_REFERENCE",
+      "treatment": "License instrument or reference translation. Exact predecessor adoption was scope-specific.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "README.md",
+      "content_basis": "new_editorial",
+      "source": "Post-F7 abstracted ECD research method and release facts",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "content_basis": "new_editorial",
+      "source": "New Chinese introduction from ECD public method and release facts",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "ROADMAP.md",
+      "content_basis": "new_editorial",
+      "source": "F7 evaluation and stopping limits plus current release scope",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "SECURITY.md",
+      "content_basis": "new_editorial",
+      "source": "SE12 reporting process and new ECD source-handling prose",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "docs/EXAMPLES.md",
+      "content_basis": "new_fiction",
+      "source": "Fictional pottery workshop episode and exposed evaluation examples",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "docs/QUICK_START.md",
+      "content_basis": "new_editorial",
+      "source": "New standalone instructions and fictional workshop prompt",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "content_basis": "new_editorial",
+      "source": "F7 receipt and Post-F7 manifests, factual status summary",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "docs/TESTS.md",
+      "content_basis": "new_editorial",
+      "source": "Current ECD local test commands and scope",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "legal/CLOUD_PROCESSING.md",
+      "content_basis": "new_editorial",
+      "source": "New explanation of inherited license section 4",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.en.md",
+      "content_basis": "new_editorial",
+      "source": "Pointer to exact candidate and reference translation",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.zh-CN.md",
+      "content_basis": "inherited_license",
+      "source": "R03 Chinese reference translation with ECD scope substitutions",
+      "authority_status": "PREDECESSOR_SCOPE_ADAPTATION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "LICENSE_INSTRUMENT_OR_REFERENCE",
+      "treatment": "License instrument or reference translation. Exact predecessor adoption was scope-specific.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "legal/REVIEW.md",
+      "content_basis": "new_editorial",
+      "source": "R01/R02 and R03 legal baselines and ECD license applicability",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "legal/RIGHTS_AUDIT.md",
+      "content_basis": "new_editorial",
+      "source": "Current ECD file review observations and licensing boundaries",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "provenance/ADAPTATION.md",
+      "content_basis": "new_editorial",
+      "source": "Current source selection and transformation record",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "provenance/SOURCE_LEDGER.json",
+      "content_basis": "generated_facts",
+      "source": "Verified archive and public predecessor pins",
+      "authority_status": "FACTUAL_ACCOUNTING_ONLY",
+      "ecd_license_designation": "FACTUAL_METADATA_OUTSIDE_GRANT",
+      "treatment": "No claim over facts, identifiers, hashes or status values.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "release-manifest.json",
+      "content_basis": "generated_facts",
+      "source": "Current ECD release metadata and SHA-256 inventory",
+      "authority_status": "FACTUAL_ACCOUNTING_ONLY",
+      "ecd_license_designation": "FACTUAL_METADATA_OUTSIDE_GRANT",
+      "treatment": "No claim over facts, identifiers, hashes or status values.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "reports/RELEASE_AUDIT.md",
+      "content_basis": "new_editorial",
+      "source": "Current ECD review scope and qualification limits",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "rights-manifest.json",
+      "content_basis": "generated_facts",
+      "source": "Current file-specific source and treatment accounting",
+      "authority_status": "FACTUAL_ACCOUNTING_ONLY",
+      "ecd_license_designation": "FACTUAL_METADATA_OUTSIDE_GRANT",
+      "treatment": "No claim over facts, identifiers, hashes or status values.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "skills/ecd/SKILL.md",
+      "content_basis": "new_method_wording",
+      "source": "Post-F7 Skill core and general workflow, re-expressed for standalone research",
+      "authority_status": "REVIEWED_PROJECTION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant. General methods and facts remain outside it.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "skills/ecd/references/evaluation.md",
+      "content_basis": "new_method_wording",
+      "source": "Post-F7 evaluation/stop method and Packet protocol constraints, re-expressed",
+      "authority_status": "REVIEWED_PROJECTION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant. General methods and facts remain outside it.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "skills/ecd/references/evidence.md",
+      "content_basis": "new_method_wording",
+      "source": "Post-F7 fidelity method and Packet identity/exposure concepts, re-expressed",
+      "authority_status": "REVIEWED_PROJECTION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant. General methods and facts remain outside it.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "skills/ecd/references/handoff.md",
+      "content_basis": "new_method_wording",
+      "source": "Post-F7 purpose, authority and stop method plus Packet handoff concepts, re-expressed",
+      "authority_status": "REVIEWED_PROJECTION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant. General methods and facts remain outside it.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "skills/ecd/references/templates.md",
+      "content_basis": "new_method_wording",
+      "source": "Post-F7 Case and Method templates and Packet evidence/negative-control concepts, re-expressed",
+      "authority_status": "REVIEWED_PROJECTION_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant. General methods and facts remain outside it.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "tests/check_release.py",
+      "content_basis": "new_code",
+      "source": "New ECD verifier drawing on SE12's published review categories, using Python standard library",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "tests/test_release.py",
+      "content_basis": "new_code",
+      "source": "New ECD regression tests and workshop fixture assertions",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    },
+    {
+      "path": "tests/workshop.json",
+      "content_basis": "new_fiction",
+      "source": "Structured fictional record and public expected outcomes from the workshop example",
+      "authority_status": "NEW_DRAFT_PENDING_ECD_ATTESTATION",
+      "ecd_license_designation": "DESIGNATED_IF_PROTECTABLE_AND_CONTROLLED",
+      "treatment": "Only actually controlled protectable expression is eligible for the designated grant.",
+      "third_party_material_bundled": false,
+      "ai_assistance": "AI-assisted candidate drafting and assembly"
+    }
+  ]
+}

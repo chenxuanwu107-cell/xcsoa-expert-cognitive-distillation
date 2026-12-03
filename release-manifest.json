@@ -1,0 +1,179 @@
+{
+  "release_candidate": "v0.1.0-rc.1",
+  "release_title": "XCSOA — Expert Cognitive Distillation",
+  "release_type": "Research Candidate / Pre-release",
+  "source_baseline": "ECD Post-F7 v0.1 original research candidate",
+  "qualification": [
+    "RESEARCH_CANDIDATE",
+    "NOT_ACTIVE",
+    "NOT_PRODUCTION_QUALIFIED"
+  ],
+  "target_repository": "chenxuanwu107-cell/xcsoa-expert-cognitive-distillation",
+  "target_tag": "v0.1.0-rc.1",
+  "license_version": "0.1.0",
+  "license_effectiveness": "PENDING_EXPRESS_ADOPTION_AND_AUTHORIZED_PUBLICATION",
+  "license": {
+    "LICENSE": {
+      "sha256": "817c99723aa776c6e08c7ef2e9eeb717fc11ef46c252bec749bc0b0878975352",
+      "unchanged_sections_2_to_9_sha256": "912545e14da0423ce08d4496ff133a60f473d7d5a0b2252e50b1987f9e1af4d6"
+    },
+    "legal/LICENSE-CANDIDATE.zh-CN.md": {
+      "sha256": "fedfe9ff2a37e3708cc223fbb521be23c99dfb5d3bfb3019418191320f042907",
+      "unchanged_sections_2_to_9_sha256": "1128f961f882fa2b7175fa15d38dd981732e8de312f36af6f34147e8aee79499"
+    }
+  },
+  "self_exclusion": "release-manifest.json excludes its own hash. Distribution checksums bind it externally.",
+  "file_count_including_manifest": 31,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 33,
+      "sha256": "fa5b2d4433b835933b22140e01833a4972a0ee8532d76951286e3dd071994af0"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 331,
+      "sha256": "79b5c96d75bd73db8774b92e8dfcfafa3a897421ad557454c8e491db5c66ac1e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 681,
+      "sha256": "0b68f33b5f12d20caaae6081e8d2d043922781a831079c1e3306d050ea8ebdb2"
+    },
+    {
+      "path": "FILE_LIST.md",
+      "bytes": 854,
+      "sha256": "d27deead5d2dad14452b7873f32456e0ee7bf31991ab2e306f01a18c9ccb31c8"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 17976,
+      "sha256": "817c99723aa776c6e08c7ef2e9eeb717fc11ef46c252bec749bc0b0878975352"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1936,
+      "sha256": "40723361e00322744989e771fb266cafbbab18d85b1a6c5ebaf9187d20a8ef60"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 1650,
+      "sha256": "f0ba004b35de2d11bfb7c78d131127fc7dfbc715dd70ca0ad31d45d3db0341ee"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 451,
+      "sha256": "71c57abb21777693d89836bd4f84f9a626998bf9646e71c4b82c1f792821bdc6"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 830,
+      "sha256": "134fcde2fdeb8f1d735e4ecf7d714098d2617783934b4943257c239d6acbc2a4"
+    },
+    {
+      "path": "docs/EXAMPLES.md",
+      "bytes": 2769,
+      "sha256": "6001a5e7e2e7c88fa00f5482ab8dca78d6487f29c3a48c7ee18fe817d9c4350d"
+    },
+    {
+      "path": "docs/QUICK_START.md",
+      "bytes": 1100,
+      "sha256": "1affbd01cf219466be14f1a0991393a50e559325c756206c44ee240b4698119e"
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "bytes": 1219,
+      "sha256": "4bcaedaca469af43bb8884306c2483eaf6fe3a0727ddbc2eebb11855fbe6e62e"
+    },
+    {
+      "path": "docs/TESTS.md",
+      "bytes": 1098,
+      "sha256": "161c8be5cd3830895750bed748ad09e392404ebc5db187d50e9fde112a928886"
+    },
+    {
+      "path": "legal/CLOUD_PROCESSING.md",
+      "bytes": 597,
+      "sha256": "62a3894bb90eadc64f1ed79d9609806ebe14532f7a0c70b62d5f77dd146094a0"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.en.md",
+      "bytes": 241,
+      "sha256": "c06d87883765accad9dfc561106376d0bcb21df6584d4db06cf095440c75895d"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.zh-CN.md",
+      "bytes": 13405,
+      "sha256": "fedfe9ff2a37e3708cc223fbb521be23c99dfb5d3bfb3019418191320f042907"
+    },
+    {
+      "path": "legal/REVIEW.md",
+      "bytes": 1283,
+      "sha256": "b4dbe520c003c08cefa83670099758bb20da6b8b18c55950762964be6742cdbd"
+    },
+    {
+      "path": "legal/RIGHTS_AUDIT.md",
+      "bytes": 971,
+      "sha256": "a368b6d82a7d2eede6a5cc0463a7e3bd9ed5aadc9607bba4c49769d2ca9482ca"
+    },
+    {
+      "path": "provenance/ADAPTATION.md",
+      "bytes": 901,
+      "sha256": "4ace438f51296b10acda16256070d9c46b1303c9699b04cae11e0ae09c02f8b5"
+    },
+    {
+      "path": "provenance/SOURCE_LEDGER.json",
+      "bytes": 1292,
+      "sha256": "fbb137e6cd46d7b644780b58a7867cec646afa834d50d3b3043e25288099cbd3"
+    },
+    {
+      "path": "reports/RELEASE_AUDIT.md",
+      "bytes": 914,
+      "sha256": "bfeda4f995f3c6d584d20fb5e2ac1bbc089db3cc4a8885bf435b0b24af1c5a20"
+    },
+    {
+      "path": "rights-manifest.json",
+      "bytes": 17253,
+      "sha256": "5beabf2bae287959cf0fac99f92ad04031f4df18dfb532f5cf6200252eecab42"
+    },
+    {
+      "path": "skills/ecd/SKILL.md",
+      "bytes": 3495,
+      "sha256": "e392a4e397e5d21df252746a208f465ff686b53b3847c6dfd29f2c7d4a24e0df"
+    },
+    {
+      "path": "skills/ecd/references/evaluation.md",
+      "bytes": 2108,
+      "sha256": "4a8df8b0cea1d755dd1270e5c667dd08282023807cf78aa6758aae1e44e4d620"
+    },
+    {
+      "path": "skills/ecd/references/evidence.md",
+      "bytes": 1907,
+      "sha256": "ed8a5d46969cfc2ad5bd3c29b8700a44d285b3e1b7f548476bd0ea3690c68325"
+    },
+    {
+      "path": "skills/ecd/references/handoff.md",
+      "bytes": 1130,
+      "sha256": "4a69c13ead5ee95538d4859119616b73ee072b72432b00d948e12d6c0e0d151f"
+    },
+    {
+      "path": "skills/ecd/references/templates.md",
+      "bytes": 1798,
+      "sha256": "979f8753f6a6b5a6406e2c39e921993908a96fe340d74fa0a7d2bf9bfb1882aa"
+    },
+    {
+      "path": "tests/check_release.py",
+      "bytes": 13715,
+      "sha256": "03c78945debd06d5d226a07e5b07123d138ad791e23c3796fa50a337143fbae2"
+    },
+    {
+      "path": "tests/test_release.py",
+      "bytes": 5409,
+      "sha256": "d5d61d380aebe90db0c15227ef459d8520768f5eacff161640db5551a203ea3d"
+    },
+    {
+      "path": "tests/workshop.json",
+      "bytes": 830,
+      "sha256": "f7a2c6a3237513cca52c2b0b3345421759df080d36b8b5631b3478031c882eac"
+    }
+  ]
+}

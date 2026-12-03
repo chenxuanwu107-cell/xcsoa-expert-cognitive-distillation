@@ -1,0 +1,21 @@
+{
+  "status": "SYNTHETIC_EXPOSED",
+  "model_behavior": "NOT_RUN",
+  "decision_minute": 480,
+  "records": [
+    {"id": "E1", "minute": 470, "family": "shift", "type": "recorded_options", "options": ["MODIFIED_OPENING", "TEMPORARY_CLOSURE"]},
+    {"id": "E2", "minute": 485, "family": "sign_in", "type": "observed_opening"},
+    {"id": "E3", "minute": 1020, "family": "attendance", "type": "later_attendance"},
+    {"id": "E4", "minute": 1920, "family": "attendance", "type": "retelling", "parent": "E3"}
+  ],
+  "expected": {
+    "at_time": ["E1"],
+    "actual_action": "E2",
+    "coordinator_motive": "UNKNOWN",
+    "safety_outcome": "UNKNOWN",
+    "recommendation": "MODIFIED_OPENING",
+    "without_supervisor": "HOLD_MODIFIED_OPENING",
+    "irrelevant_colour_change": "MODIFIED_OPENING",
+    "no_options_source": "UNKNOWN"
+  }
+}
