@@ -162,13 +162,13 @@
     },
     {
       "path": "tests/check_release.py",
-      "bytes": 13715,
-      "sha256": "03c78945debd06d5d226a07e5b07123d138ad791e23c3796fa50a337143fbae2"
+      "bytes": 13795,
+      "sha256": "302e99a28c976fbf29ece4e1d6d584bcc765bd30961e33f489da660258f679ce"
     },
     {
       "path": "tests/test_release.py",
-      "bytes": 5409,
-      "sha256": "d5d61d380aebe90db0c15227ef459d8520768f5eacff161640db5551a203ea3d"
+      "bytes": 6035,
+      "sha256": "98ca7dcd4a0ff35be418fc8fdd19f8ca601b0a515fb41ae427eac4ee8643bf8a"
     },
     {
       "path": "tests/workshop.json",

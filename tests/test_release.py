@@ -55,6 +55,20 @@ class ReleaseChecks(unittest.TestCase):
         self.assertEqual(issues, ["fixture:1: provider_credentials"])
         self.assertNotIn(fake, repr(issues))
 
+    def test_github_noreply_identity_allowlist_and_private_email_blocks(self):
+        self.assertEqual(
+            scan_text("fixture", b"yidewen <227710604+chenxuanwu107-cell@users.noreply.github.com>"),
+            [],
+        )
+        for bad in (
+            "alice" + "@" + "gmail.com",
+            "bob" + "@" + "company.com",
+            "user" + "@" + "evil-users.noreply.github.com",
+            "user" + "@" + "sub.users.noreply.github.com",
+            "user" + "@" + "users.noreply.github.com.evil.com",
+        ):
+            self.assertEqual(scan_text("fixture", bad.encode()), ["fixture:1: private_email"])
+
     def test_private_asset_path_is_rejected(self):
         (self.candidate / "extra.sqlite").write_bytes(b"fictional data")
         self.assertIn("extra.sqlite: prohibited release path", check_tree(self.candidate)["issues"])

@@ -18,7 +18,7 @@ RULES = {
     "provider_credentials": r"\b(?:sk-[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16}|ASIA[A-Z0-9]{16}|AIza[\w-]{30,}|xox[baprs]-[\w-]{16,})\b",
     "credential_value": r"(?i)\bbearer\s+[\w.~+-]{16,}|\b(?:api[_-]?key|password|client[_-]?secret|access[_-]?token)\s*[:=]\s*[\"']?[\w+/=-]{16,}",
     "private_platform_locator": r"\b(?:ou_|oc_|cli_|libfile_)[A-Za-z0-9]{12,}\b|https://(?:drive|docs)\.google\.com/",
-    "private_email": r"\b[\w.+-]+@(?!(?:[\w-]+\.)*(?:invalid|example)\b)[\w.-]+\.[A-Za-z]{2,}\b",
+    "private_email": r"\b(?![0-9A-Za-z._+-]+@users\.noreply\.github\.com(?![A-Za-z0-9-]|\.[A-Za-z0-9.-]))[\w.+-]+@(?!(?:[\w-]+\.)*(?:invalid|example)\b)[\w.-]+\.[A-Za-z]{2,}\b",
     "internal_fingerprint": r"\b(?:original_workspace" r"_path|F7_EXACT_" r"REPORTS|RESEARCH_ONLY/" r"CANDIDATES|NEGATIVE_CONTROL_AUDIT\.json|DELTA_M2P\.txt|XUANWU_[A-Z0-9_]+)\b",
 }
 RULES = {name: re.compile(pattern) for name, pattern in RULES.items()}
